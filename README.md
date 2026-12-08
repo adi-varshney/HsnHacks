@@ -41,3 +41,7 @@ No secrets are required for the basic site. If you add APIs or dynamic features,
 **Recommended:** Deploy with Vercel. Connect your repository, set the framework to Next.js, and Vercel will handle builds automatically.
 
 For other platforms, ensure Node.js 18+ is available, run `npm install` followed by `npm run build`, and start the server with `npm start`.
+
+## Integrated registration
+
+See [REGISTRATION_SETUP.md](REGISTRATION_SETUP.md) to connect `/register` to the organizers' Google Sheet. The form requires server-only environment variables before it can save registrations.
