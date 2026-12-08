@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const contacts = [
   { club: "HSN CS Club", email: "hsncsclub@wwprsd.org" },
-  { club: "Girls Who Code", email: "hsn.girlswhocode@wwprsd.org" },
+  { club: "Girls Who Code", email: "hsn.girlswhocode@gmail.com" },
 ];
 const emailBothClubs = `mailto:${contacts.map(({ email }) => email).join(",")}?subject=HSN%20Hacks%202027%20Question`;
 
