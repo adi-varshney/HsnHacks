@@ -1,9 +1,10 @@
+import Link from "next/link";
 import NavBar from "../_components/NavBar";
 import Footer from "../_components/Footer";
 
 const overview = [
   ["Date", "January 30, 2027"],
-  ["Theme", "Environmental protection"],
+  ["Theme", "Revealed on event day"],
   ["Team size", "Up to 4 people"],
   ["Prizes", "$500+"],
 ];
@@ -17,7 +18,7 @@ export default function Info() {
   return (
     <>
       <NavBar />
-      <main className="inner-main section-wrap">
+      <main id="main-content" className="inner-main section-wrap">
         <header className="inner-hero">
           <p className="section-kicker">/ HSN HACKS 2027</p>
           <h1>Event <em>details.</em></h1>
@@ -39,8 +40,8 @@ export default function Info() {
         </div>
 
         <section className="details-section">
-          <div><span className="mini-label">03 / MORE TO COME</span><h2>More event information</h2></div>
-          <p>Details for registration, the event guide, workshops, venue, hours, schedule, judging, food, and transportation are TBD. We&apos;ll add them here as they&apos;re confirmed.</p>
+          <div><span className="mini-label">03 / REGISTRATION</span><h2>Save your spot</h2></div>
+          <p><Link href="/register" className="text-link">Register directly on our website ↗</Link><br/> Venue, hours, the event guide, workshops, schedule, judging, food, and transportation details will be posted as they are confirmed.</p>
         </section>
       </main>
       <Footer />

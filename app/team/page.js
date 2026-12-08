@@ -54,7 +54,7 @@ export default function Team() {
   return (
     <>
       <NavBar />
-      <main className="inner-main section-wrap team-main">
+      <main id="main-content" className="inner-main section-wrap team-main">
         <header className="team-intro">
           <div className="club-logo club-logo-gwc">
             <Image src="/girlsWhoCode.png" alt="Girls Who Code logo" width={160} height={160} priority />

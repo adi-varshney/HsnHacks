@@ -11,7 +11,7 @@ export default function WorkshopsPage() {
   return (
     <>
       <NavBar />
-      <main className="inner-main section-wrap">
+      <main id="main-content" className="inner-main section-wrap">
         <header className="inner-hero">
           <p className="section-kicker">/ LEARN & BUILD</p>
           <h1>Workshops<span className="punctuation">.</span></h1>

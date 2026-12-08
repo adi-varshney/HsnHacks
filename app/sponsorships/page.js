@@ -6,7 +6,7 @@ export default function Sponsorships() {
   return (
     <>
       <NavBar />
-      <main className="inner-main section-wrap">
+      <main id="main-content" className="inner-main section-wrap">
         <header className="inner-hero">
           <p className="section-kicker">/ PARTNERS</p>
           <h1>Sponsors<span className="punctuation">.</span></h1>
