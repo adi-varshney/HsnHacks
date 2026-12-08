@@ -14,3 +14,53 @@
 /* Signal field and luminous architectural details */
 .signal-field{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}.scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;background:#79aaff;box-shadow:0 0 18px #4c8cff;transform-origin:left;z-index:60;pointer-events:none}.hero{position:relative}.hero:before{content:"";position:absolute;inset:0 -20px;background-image:linear-gradient(#4d7fd00a 1px,transparent 1px),linear-gradient(90deg,#4d7fd00a 1px,transparent 1px);background-size:65px 65px;mask-image:radial-gradient(ellipse,black,transparent 70%);pointer-events:none;z-index:-1}.hero h1 em{background:linear-gradient(100deg,#f2f7ff,#7eacff 45%,#357aff);background-clip:text;-webkit-background-clip:text;color:transparent}.signal-core:after{content:"";position:absolute;inset:45px 20px;border:1px solid #5079ba24;border-radius:50%;background:repeating-conic-gradient(from 0deg,transparent 0deg 14deg,#80abff30 14deg 14.4deg,transparent 14.4deg 15deg);mask-image:radial-gradient(circle,transparent 67%,black 68%,black 69%,transparent 70%);pointer-events:none;animation:spin 100s linear infinite}.experience-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at top right,#377fff23,transparent 65%);opacity:0;transition:opacity .4s}.experience-card:hover:after{opacity:1}.card-glyph{font-family:monospace;letter-spacing:-.1em;font-weight:700}.vault-corners{position:absolute;inset:10px;border:1px solid #82b0ff45;clip-path:polygon(0 0,20px 0,20px 1px,calc(100% - 20px) 1px,calc(100% - 20px) 0,100% 0,100% 20px,calc(100% - 1px) 20px,calc(100% - 1px) calc(100% - 20px),100% calc(100% - 20px),100% 100%,calc(100% - 20px) 100%,calc(100% - 20px) calc(100% - 1px),20px calc(100% - 1px),20px 100%,0 100%,0 calc(100% - 20px),1px calc(100% - 20px),1px 20px,0 20px)}.field input:focus,.field select:focus,.field textarea:focus{border-color:#80aaff;background:#0d1830}.registration-form fieldset:disabled{opacity:.65}.close-asterisk{font-family:monospace}.footer-intro h2 em{font-style:normal;color:var(--blue)}
 @media(prefers-reduced-motion:reduce){.signal-field{display:none}}
+
+:root {
+  --font-main: "Space Grotesk", Arial, sans-serif;
+  --font-display: "Chakra Petch", var(--font-main);
+}
+
+body {
+  font-family: var(--font-main);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
+
+/* Keep the native page scrollbar, with colors from the site's blue palette. */
+@media (forced-colors: none) {
+  html {
+    --scrollbar-track: #0b101d;
+    --scrollbar-thumb: #4985ff;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  @supports selector(::-webkit-scrollbar) {
+    html {
+      scrollbar-color: auto;
+    }
+
+    html::-webkit-scrollbar {
+      width: 12px;
+      height: 12px;
+    }
+
+    html::-webkit-scrollbar-track,
+    html::-webkit-scrollbar-corner {
+      background: var(--scrollbar-track);
+    }
+
+    html::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #8ab4ff, var(--scrollbar-thumb) 55%, #2464dd);
+      background-clip: padding-box;
+      border: 1px solid var(--scrollbar-track);
+      border-radius: 0;
+    }
+
+    html::-webkit-scrollbar-thumb:hover,
+    html::-webkit-scrollbar-thumb:active {
+      background-image: linear-gradient(180deg, #a4c4ff, #649bff 55%, #3777ed);
+    }
+  }
+}
