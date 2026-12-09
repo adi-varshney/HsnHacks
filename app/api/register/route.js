@@ -28,6 +28,6 @@ export async function POST(request) {
     }
     return json({ ok: true }, 200);
   } catch {
-    return json({ error: "We couldn’t confirm that your registration was saved. Your answers are still here. Please try again; using the same email won’t create another signup." }, 502);
+    return json({ error: "We couldn't confirm that your registration was saved. Your answers are still here. Trying again with the same school email won't create another signup." }, 502);
   }
 }

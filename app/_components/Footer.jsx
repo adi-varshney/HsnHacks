@@ -8,7 +8,7 @@ const emailBothClubs = `mailto:${contacts.map(({ email }) => email).join(",")}?s
 
 export default function Footer() {
   return (
-    <footer className="site-footer">
+    <footer id="contact-organizers" className="site-footer">
       <div className="section-wrap footer-layout">
         <div className="footer-intro">
           <p className="footer-eyebrow">HSN HACKS / 2027</p>

@@ -35,7 +35,7 @@ export default function Info() {
           <section className="info-card eligibility-card">
             <div className="info-card-head"><span className="mini-label">02 / ELIGIBILITY</span><h2>Who can participate?</h2></div>
             <p><strong>All WW-P (West Windsor-Plainsboro) district middle and high school students are welcome!</strong></p>
-            <p>Students from other New Jersey schools or clubs may participate; please contact the event organizers for further information.</p>
+            <p>Students from other New Jersey schools or clubs may participate. Please <a href="#contact-organizers" className="underline">contact the organizers</a> for details about signing up.</p>
           </section>
         </div>
 

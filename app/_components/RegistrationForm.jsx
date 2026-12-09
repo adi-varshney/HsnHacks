@@ -30,7 +30,16 @@ export default function RegistrationForm() {
   <fieldset disabled={status === "sending"}><legend>01 / The basics</legend><div className="field-grid">
    <label className="field">First name *<input name="firstName" autoComplete="given-name" required maxLength={80}/></label>
    <label className="field">Last name *<input name="lastName" autoComplete="family-name" required maxLength={80}/></label>
-   <label className="field full">Email address *<input name="email" type="email" autoComplete="email" required maxLength={254} placeholder="you@example.com"/><span className="field-hint">Use an address where you can receive event updates.</span></label>
+   <div className="field full">
+    <label htmlFor="school-email">WW-P school email *</label>
+    <input id="school-email" name="schoolEmail" type="email" autoComplete="section-school email" required maxLength={254} pattern={String.raw`.+@[wW][wW][pP][rR][sS][dD]\.[oO][rR][gG]`} title="Use your school email ending in @wwprsd.org" placeholder="you@wwprsd.org" aria-describedby="school-email-hint"/>
+    <p className="field-hint" id="school-email-hint">WW-P students should use their @wwprsd.org email. Students from other New Jersey schools or clubs may participate. Please <a href="#contact-organizers" className="underline">contact the organizers</a> for details instead of submitting this form.</p>
+   </div>
+   <div className="field full">
+    <label htmlFor="personal-email">Personal email (recommended, optional)</label>
+    <input id="personal-email" name="personalEmail" type="email" autoComplete="section-personal email" maxLength={254} placeholder="you@example.com" aria-describedby="personal-email-hint"/>
+    <p className="field-hint" id="personal-email-hint">School email may block messages from outside the district. If you add a personal email, use one you can check. We’ll only use it to contact you about HSN Hacks.</p>
+   </div>
    <label className="field">School *<input name="school" required maxLength={150} autoComplete="organization" placeholder="Your school name"/></label>
    <label className="field">Grade *<select name="grade" defaultValue="" required><option value="" disabled>Select grade</option>{grades.map(g=><option key={g} value={g}>{g}</option>)}</select></label>
   </div></fieldset>
@@ -44,6 +53,6 @@ export default function RegistrationForm() {
   <label className="check-field"><input name="consent" type="checkbox" required disabled={status === "sending"}/><span>I agree that the HSN Hacks organizers may store these registration details and contact me about this event. Details are used for event planning and coordination. *</span></label>
   {status === "error" && <div className="form-message" role="alert" ref={notice} tabIndex={-1}>{message}</div>}
   <button type="submit" className="button button-primary form-submit" disabled={status === "sending"}>{status === "sending" ? "Saving your registration…" : "Register for HSN Hacks"}<span aria-hidden="true">↗</span></button>
-  <p className="form-note">Need to change a submitted response? Contact the organizers below. Students outside WW-P should confirm eligibility with the organizers first.</p>
+  <p className="form-note">Need to change a submitted response? <a href="#contact-organizers" className="underline">Contact the organizers</a>.</p>
  </form>;
 }
